@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
 
-      - uses: pnpm/action-setup@v4.3.0
+      - uses: pnpm/action-setup@v4.4.0
 
       - uses: actions/setup-node@v4.4.0
         with:
@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
 
-      - uses: pnpm/action-setup@v4.3.0
+      - uses: pnpm/action-setup@v4.4.0
 
       - uses: actions/setup-node@v4.4.0
         with:
@@ -63,7 +63,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
 
-      - uses: pnpm/action-setup@v4.3.0
+      - uses: pnpm/action-setup@v4.4.0
 
       - uses: actions/setup-node@v4.4.0
         with:
